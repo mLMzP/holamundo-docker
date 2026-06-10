@@ -1,0 +1,4 @@
+# Configuracion comun a todos los entornos.
+# Si no se activa ningun perfil, se usa este saludo por defecto.
+app:
+  saludo: "Hola Mundo (sin perfil)"

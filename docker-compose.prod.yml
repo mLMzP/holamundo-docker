@@ -1,0 +1,12 @@
+# Entorno de PRODUCCION (simulada)
+# Levantar con:  docker compose -f docker-compose.prod.yml up -d --build
+name: holamundo-prod
+
+services:
+  app:
+    build: .
+    container_name: holamundo-prod
+    ports:
+      - "9090:8080"          # http://localhost:9090
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
